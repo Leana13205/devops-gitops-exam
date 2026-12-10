@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: demo-web
 spec:
-  replicas: 1
+  replicas: 2
   progressDeadlineSeconds: 120
   selector:
     matchLabels: &id001
@@ -29,7 +29,7 @@ spec:
           '
         env:
         - name: APP_VERSION
-          value: 1.0.0
+          value: 1.2.0-Lebedeva
         ports:
         - name: http
           containerPort: 80
